@@ -1,0 +1,43 @@
+Audiophile Heaven Music Player
+Copyright © 2026 Audiophile Heaven
+
+The player is free to use. It is not open source: the program is given away, its source is not.
+
+
+You may
+
+- use it free of charge, at home and at work, on as many computers as you like;
+- copy it and pass it on free of charge, as long as it is unchanged and this text stays with it (with the AppImage, pass on
+  the file "sources-of-others" too, or say where our page is);
+- show it, write about it, and use pictures and recordings of it, also where you earn money with that.
+
+
+Please ask us first if you want to
+
+- sell it, or ship it with a device or as part of another product;
+- pass on a changed version;
+- use the name Audiophile Heaven, the player's name or its icon for something else.
+
+
+No warranty
+
+We make it with care, but it comes as it is. We cannot promise that it is free of faults or right for what you want to do.
+As far as the law allows, we are not liable for damage that comes from using it, to your files, your computer or your audio
+gear. Rights the law gives you that nobody can take away stay yours.
+
+
+What others made
+
+Some parts were made by others. They stay under their own licences, which lie beside this text, and nothing above takes
+away what those licences give you:
+
+- The libraries under the GNU Lesser General Public License, libsndfile and the SoX Resampler, are files of their own. You
+  may put your own versions in their place. For that you may also change the player for your own use, and take it apart to
+  find faults in such changes.
+- Symphonia and UniFFI are under the Mozilla Public License 2.0. We use them unchanged; "Licences of others.txt" says where
+  their source is.
+- The headphone curves are data under Creative Commons Attribution-ShareAlike 4.0. You may take them, change them and pass
+  them on under that licence, if you name their makers and OPRA.
+
+
+Questions: audiophileheavenreviews@gmail.com

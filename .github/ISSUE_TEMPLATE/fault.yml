@@ -1,0 +1,58 @@
+name: Something is wrong
+description: The player does not do what it should
+labels: [fault]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What you did, what you heard or saw, and what you expected. A picture helps.
+    validations:
+      required: true
+  - type: dropdown
+    id: again
+    attributes:
+      label: Does it happen again?
+      options: [Every time, Sometimes, Only once so far, I have not tried]
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version of the player
+      description: Settings, About
+      placeholder: "0.9.0"
+    validations:
+      required: true
+  - type: dropdown
+    id: how
+    attributes:
+      label: Installed how?
+      options: [Arch package, AppImage]
+    validations:
+      required: true
+  - type: input
+    id: system
+    attributes:
+      label: Your system
+      description: Linux and its version, desktop, Wayland or X11
+      placeholder: Fedora 43, GNOME, Wayland
+    validations:
+      required: true
+  - type: input
+    id: dac
+    attributes:
+      label: Your DAC or sound card, and how the player uses it
+      description: "Held alone, or shared through PipeWire or PulseAudio: the list of outputs (the headphones beside the volume) says it"
+      placeholder: Topping E30 II, held alone
+  - type: textarea
+    id: line
+    attributes:
+      label: What did the line at the bottom say about the sound?
+      placeholder: FLAC 16-bit 44.1 kHz, Bit-perfect
+  - type: textarea
+    id: note
+    attributes:
+      label: If it closed by itself
+      description: "What coredumpctl info ah-music says. Read it first: names of your folders may be in it."
+      render: text
