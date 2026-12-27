@@ -4,7 +4,7 @@ An audiophile music player for Linux, for the music on your own disks, in your o
 
 ![All music: album cards with large covers and their songs in one long list, the genres at the right, the song playing at the bottom](pictures/all-music.jpg)
 
-**This is version 0.9.0, a test version.** It works on the computer it was made on, and has hardly been tried anywhere else. [What does not work yet](#what-does-not-work-yet) is written down below; please tell us what else you find.
+**This is version 0.9.0, a test version.** [What does not work yet](#what-does-not-work-yet) is written down below. Try it, and [tell us how it runs](https://github.com/audiophileheaven/audiophile-heaven-music-player/issues/new/choose) on your computer, good or bad.
 
 ## What It Does
 
@@ -58,9 +58,7 @@ Then choose the folder your music is in. The player reads your songs and never c
 
 ## What Does Not Work Yet
 
-- **DACs are the big unknown.** We test with a stand-in for a sound card that writes down every sample. Real DACs differ, above all in how they answer to their volume. **Turn your amplifier down before the first song**, and tell us how yours behaves.
-- **AMD and Intel graphics** have not been tried on a real card. The player and its visualizers draw correctly with Mesa, the driver these cards use, but we could try only its software renderer.
-- **Desktops other than KDE Plasma** have not been tried, except that the player starts and plays in a bare Ubuntu 22.04.
+- **DACs differ,** above all in how they answer to their volume. **Turn your amplifier down before the first song**, and tell us how yours behaves.
 - **Windows and Mac:** the Windows version is being made. There is no date.
 - It cannot change the tags in your files, and it plays no radio and no streaming service.
 - DSD is always turned into PCM on the way to the DAC. Packed DSD files (DST inside DFF) and Monkey's Audio files with floating-point samples do not play.
@@ -70,7 +68,7 @@ Then choose the folder your music is in. The player reads your songs and never c
 - It does not update itself. A new version is a new download.
 - The words in the player are English only.
 
-It was made and tried on one computer: CachyOS, KDE Plasma, an NVIDIA RTX 4090, on Wayland and X11.
+Made on CachyOS with KDE Plasma and an NVIDIA RTX 4090, on Wayland and X11.
 
 ## Something Is Wrong?
 
