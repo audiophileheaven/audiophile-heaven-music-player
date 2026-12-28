@@ -6,7 +6,7 @@ body:
     id: system
     attributes:
       label: Your system
-      description: Linux and its version, desktop, Wayland or X11, graphics card
+      description: Windows and its version, or your Linux, its version, desktop, Wayland or X11; the graphics card
     validations:
       required: true
   - type: input
@@ -19,4 +19,4 @@ body:
     id: what
     attributes:
       label: How does it behave?
-      description: "Your Gear has a test for your DAC: what does it say? Does its volume follow the player? Anything that was not as good as the rest?"
+      description: "On Linux, Your Gear has a test for your DAC: what does it say? Does its volume follow the player? Anything that was not as good as the rest?"
