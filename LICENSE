@@ -31,9 +31,9 @@ What others made
 Some parts were made by others. They stay under their own licences, which lie beside this text, and nothing above takes
 away what those licences give you:
 
-- The libraries under the GNU Lesser General Public License, libsndfile and the SoX Resampler, are files of their own. You
-  may put your own versions in their place. For that you may also change the player for your own use, and take it apart to
-  find faults in such changes.
+- The libraries under the GNU Lesser General Public License, libsndfile, the SoX Resampler and the AAC decoder of
+  FFmpeg, are files of their own. You may put your own versions in their place. For that you may also change the player for
+  your own use, and take it apart to find faults in such changes.
 - Symphonia and UniFFI are under the Mozilla Public License 2.0. We use them unchanged; "Licences of others.txt" says where
   their source is.
 - The headphone curves are data under Creative Commons Attribution-ShareAlike 4.0. You may take them, change them and pass
