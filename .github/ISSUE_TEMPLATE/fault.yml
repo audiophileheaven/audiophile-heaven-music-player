@@ -21,7 +21,7 @@ body:
     attributes:
       label: Version of the player
       description: Settings, About
-      placeholder: "0.9.6"
+      placeholder: "0.9.7"
     validations:
       required: true
   - type: dropdown
